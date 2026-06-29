@@ -1,0 +1,10 @@
+PyPDF2
+pdfplumber
+rapidfuzz
+sentence-transformers
+faiss-cpu
+scikit-learn
+pandas
+numpy
+gradio
+reportlab

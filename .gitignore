@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS 
+.vscode/
+
+# PyCharm
+.idea/
+
+# Model files
+models/
+
+# Generated data
+data/job_database.json
+
+# Operating System
+.DS_Store
+Thumbs.db
